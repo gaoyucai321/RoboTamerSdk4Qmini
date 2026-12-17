@@ -1,3 +1,24 @@
+# RoboTamerSdk4Qmini — Personal development fork
+
+**Fork owner:** [Yucai Gao (@gaoyucai321)](https://github.com/gaoyucai321)
+
+This repository is a personal development fork of [VSISLab/RoboTamerSdk4Qmini](https://github.com/vsislab/RoboTamerSdk4Qmini), created to explore continued development of C++ robot control and deployment software. The original code and research are credited to the upstream authors.
+
+## Development roadmap
+
+- Review build dependencies and document reproducible installation.
+- Evaluate compatibility with Ubuntu 24.04 and ROS 2 Jazzy.
+- Improve configuration, testing and deployment documentation.
+- Record verified fixes and new features in future commits and releases.
+
+These are planned tasks, not completed features. The inherited implementation has not yet been independently validated in this fork.
+
+## Upstream documentation
+
+The original project documentation below is retained for reference, including its author credits, installation instructions, citations and maintenance status.
+
+---
+
 # RoboTamerSdk4Qmini_v1.0
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 ![C++](https://img.shields.io/badge/Code%20Language-C++-blue.svg) 
